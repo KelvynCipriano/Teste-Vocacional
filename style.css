@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+h1 {
+    color: #005a9c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0));
+    margin-bottom: 30px;
+}
+
+.question-block {
+    margin-bottom: 25px;
+}
+
+.question-text {
+    font-weight: 600;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* AGORA, a própria LABEL é o nosso container clicável */
+label.option {
+    display: flex; /* Usamos flex para alinhar o botão e o texto */
+    align-items: center;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+label.option:hover {
+    background-color: #e9ecef;
+}
+
+label.option input[type="radio"] {
+    margin-right: 12px; /* Espaçamento entre o botão e o texto */
+    flex-shrink: 0; /* Impede que o botão seja espremido */
+}
+
+/* Estiliza a LABEL inteira quando o input DENTRO dela for selecionado */
+label.option:has(input[type="radio"]:checked) {
+    background-color: #cce5ff;
+    border-color: #007bff;
+    font-weight: 600;
+    color: #004085;
+}
+
+#submitBtn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 30px;
+}
+
+#submitBtn:hover {
+    background-color: #0056b3;
+}
+
+.result-container {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 8px;
+    background-color: #e2f0d9;
+    border: 1px solid #a8d08d;
+}
+
+.result-container h2 {
+    margin-top: 0;
+    color: #385723;
+}
